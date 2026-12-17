@@ -152,7 +152,7 @@
   </main>
 
   <footer>
-    <p>Las noticias son enlaces a los sitios de cada medio; este tablero solo muestra el titular. Clima: Open-Meteo. Focos de calor: NASA FIRMS (satélite VIIRS), con baja confianza descartada. Mapa: © OpenStreetMap, © CARTO.</p>
+    <p>Las noticias son enlaces a los sitios de cada medio; este tablero solo muestra el titular. Clima: Open-Meteo. Focos de calor: NASA FIRMS (satélite VIIRS), con baja confianza descartada. Mapa: © OpenStreetMap contributors.</p>
     <p>Para alertas oficiales por tormentas, calor o frío, consultá el <a href="https://www.smn.gob.ar" target="_blank" rel="noopener noreferrer">Servicio Meteorológico Nacional</a>. Un foco de calor es una detección satelital: no siempre es un incendio.</p>
   </footer>
 </div>
@@ -204,9 +204,9 @@
 
   /* ---------- Mapa ---------- */
   var mapa = L.map("mapa", { scrollWheelZoom: false }).setView(PROVINCIA.centro, PROVINCIA.zoom);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 18,
-    attribution: "© OpenStreetMap contributors © CARTO"
+    attribution: "© OpenStreetMap contributors"
   }).addTo(mapa);
   L.circleMarker(CIUDAD, { radius: 6, color: "#1d2a33", weight: 2, fillColor: "#f7f9f8", fillOpacity: 1 })
     .addTo(mapa).bindTooltip("Ciudad de Córdoba");
